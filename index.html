@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ResQNet - Turning Panic into Response</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="manifest.json">
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+</head>
+
+<body>
+
+<header>
+  <div class="brand">
+    <div class="logo">🚨 ResQNet</div>
+    <div class="tagline">Turning Panic into Response</div>
+  </div>
+  <button onclick="toggleDarkMode()">🌙</button>
+</header>
+
+<!-- LOGIN -->
+<div id="loginScreen" class="login-screen">
+<h2>Login</h2>
+<input type="text" id="username" placeholder="Enter name">
+<button onclick="login()">Login</button>
+</div>
+
+<!-- MAIN APP -->
+<div id="app" style="display:none;">
+
+<div class="container">
+
+<div class="card">
+<h3>Select Emergency</h3>
+<select id="emergencyType">
+<option value="Medical Aid">🚑 Medical Aid</option>
+<option value="Fire">🔥 Fire</option>
+<option value="Police">🚓 Police</option>
+<option value="Female Safety">🧍‍♀️ Female Safety</option>
+<option value="Rescue">🚨 Rescue</option>
+</select>
+
+<button onclick="sendAlert()">Send Alert</button>
+</div>
+
+<div class="card">
+<p id="status">Status: Waiting...</p>
+</div>
+
+<div id="map"></div>
+
+<div class="card" id="helpSection">
+<h3>Nearby Help</h3>
+<ul id="helpList"></ul>
+</div>
+
+<div id="profileSection" class="card" style="display:none;">
+<h3>Profile</h3>
+<p id="userDisplay"></p>
+<button onclick="logout()">Logout</button>
+</div>
+
+</div>
+
+<!-- Bottom Nav -->
+<div class="bottom-nav">
+<button onclick="showSection('map')">🏠</button>
+<button onclick="showSection('help')">📍</button>
+<button onclick="showSection('profile')">👤</button>
+</div>
+
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

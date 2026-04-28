@@ -1,0 +1,118 @@
+body {
+margin: 0;
+font-family: Arial;
+background: #f0f2f5;
+padding-bottom: 70px;
+}
+
+header {
+background: red;
+color: white;
+padding: 12px;
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+position: relative; /* IMPORTANT */
+box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.container {
+padding: 15px;
+max-width: 500px;
+margin: auto;
+padding-bottom: 80px; /* 👈 THIS FIXES OVERLAP */
+}
+
+.card {
+background: white;
+padding: 15px;
+margin-bottom: 15px;
+border-radius: 12px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+select, button:not(header button) {
+width: 100%;
+}
+
+button {
+background: red;
+color: white;
+border: none;
+}
+
+#map {
+height: 350px;
+border-radius: 12px;
+margin-bottom: 20px;
+}
+
+.bottom-nav {
+position: fixed;
+bottom: 0;
+left: 0;
+width: 100%;
+background: red;
+display: flex;
+justify-content: space-around;
+padding: 10px;
+z-index: 1000;
+box-shadow: 0 -2px 10px rgba(0,0,0,0.2);
+}
+
+.login-screen {
+position: fixed;
+width: 100%;
+height: 100%;
+background: white;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+/* DARK MODE */
+.dark {
+background: #121212;
+color: white;
+}
+
+.dark .card {
+background: #1e1e1e;
+}
+
+.brand {
+display: flex;
+flex-direction: column;
+align-items: center; /* 👈 THIS FIXES CENTER */
+text-align: center;
+}
+
+.logo {
+font-size: 20px;
+font-weight: bold;
+}
+
+.tagline {
+font-size: 12px;
+opacity: 0.9;
+}
+
+header {
+box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+header button {
+position: absolute;
+right: 15px;   /* moves to right */
+top: 50%;
+transform: translateY(-50%);
+background: none;
+border: none;
+color: white;
+font-size: 20px;
+cursor: pointer;
+width: auto;   /* IMPORTANT (override full width) */
+padding: 5px 8px;
+}
